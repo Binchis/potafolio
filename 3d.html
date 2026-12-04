@@ -18,7 +18,7 @@
         <div class="logo">BINCHIS</div>
         <div class="nav-links">
             <a href="index.html">INICIO</a>
-            <a href="video.html">VIDEO</VIdeo></a>
+            <a href="video.html">VIDEO</a>
             <a href="pixelart.html">PIXEL ART</a>
             <a href="2d.html">2D</a>
             <a href="fotografia.html">FOTO</a>
@@ -36,347 +36,367 @@
                 TRIDIMENSIONALES
             </div>
         </div>
+
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-top: 1.5rem;" data-aos="fade-up" data-aos-delay="150">
+            <a href="#animaciones" style="padding: 0.65rem 1.4rem; border-radius: 999px; border: 1px solid var(--accent-verde); color: var(--accent-verde); font-family: monospace; font-size: 0.85rem; letter-spacing: 1px;">
+                01 / ANIMACIONES &amp; RIGGING
+            </a>
+            <a href="#modelos" style="padding: 0.65rem 1.4rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.2); color: #fff; font-family: monospace; font-size: 0.85rem; letter-spacing: 1px;">
+                02 / MODELOS 3D
+            </a>
+        </div>
     </header>
 
-    <div style="max-width: 1400px; margin: 0 auto; padding: 0 5% 100px;">
+    <main style="max-width: 1400px; margin: 0 auto; padding: 0 5% 100px;">
 
-        <div class="project-grid">
+        <!-- SECCIÓN 1: ANIMACIONES Y VIDEOS -->
+        <section id="animaciones" style="padding-top: 4rem; margin-bottom: 6rem;">
+            <h2 style="font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 2.5rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 1rem;" data-aos="fade-right">
+                <span style="color: var(--accent-verde);">01 //</span> ANIMACIONES &amp; RIGGING
+            </h2>
 
-                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
-                <div class="media-container">
-                    <model-viewer 
-                        src="3d/busto.glb" 
-                        alt="Esculpido" 
-                        loading="lazy"
-                        camera-controls 
-                        auto-rotate 
-                        shadow-intensity="1"
-                        camera-orbit="45deg 55deg 4m">
-                    </model-viewer>
-                </div>
-                <div class="project-info">
-                    <h3>Character: Jesica</h3>
-                    <p>Nuevo modelo 3D de un busto.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">GLB</span>
-                        <span class="tech-tag">Modelado</span>
-                    </div>
-                </div>
-            </article>
-
-               <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
-                <div class="media-container">
-                    <model-viewer 
-                        src="3d/coca.glb" 
-                        alt="Esculpido" 
-                        loading="lazy"
-                        camera-controls 
-                        auto-rotate 
-                        shadow-intensity="1"
-                        camera-orbit="45deg 55deg 4m">
-                    </model-viewer>
-                </div>
-                <div class="project-info">
-                    <h3>Character: Coca</h3>
-                    <p>Nuevo modelo 3D de un gatito.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">GLB</span>
-                        <span class="tech-tag">Modelado</span>
-                    </div>
-                </div>
-            </article>
-
-              <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
-                <div class="media-container">
-                    <model-viewer 
-                        src="3d/plaid_reverie.glb" 
-                        alt="Esculpido" 
-                        loading="lazy"
-                        camera-controls 
-                        auto-rotate 
-                        shadow-intensity="1"
-                        camera-orbit="45deg 55deg 4m">
-                    </model-viewer>
-                </div>
-                <div class="project-info">
-                    <h3>Character: Yeyis</h3>
-                    <p>Nuevo modelo 3D de Yeye.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">GLB</span>
-                        <span class="tech-tag">Modelado</span>
-                    </div>
-                </div>
-            </article>
-
-             <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
-                <div class="media-container">
-                    <model-viewer 
-                        src="3d/neon_solitude.glb" 
-                        alt="Esculpido" 
-                        loading="lazy"
-                        camera-controls 
-                        auto-rotate 
-                        shadow-intensity="1"
-                        camera-orbit="45deg 55deg 4m">
-                    </model-viewer>
-                </div>
-                <div class="project-info">
-                    <h3>Character: Yeye</h3>
-                    <p>Nuevo modelo 3D de Yeye.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">GLB</span>
-                        <span class="tech-tag">Modelado</span>
-                    </div>
-                </div>
-            </article>
-            
-            <article class="card-3d" data-aos="fade-up" data-aos-delay="200">
-                <div class="media-container">
-                    <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
-                        <source data-src="3d/antesdesub.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Composicion</h3>
-                    <p>Ella es Yeyisss</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Animación</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card-3d" data-aos="fade-up" data-aos-delay="200">
-                <div class="media-container">
-                    <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
-                        <source data-src="3d/bmth.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Dehumanizade</h3>
-                    <p>Fanmede "Dehumanizade BMTH"</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Animación</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card-3d" data-aos="fade-up" data-aos-delay="200">
-                <div class="media-container">
-                    <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
-                        <source data-src="3d/jess3_2.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Animación: Jess</h3>
-                    <p>Secuencia animada de Yeyisss.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Animación</span>
-                    </div>
-                </div>
-            </article>
-
-            
-            <article class="card-3d" data-aos="fade-up" data-aos-delay="200">
-                <div class="media-container">
-                    <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
-                        <source data-src="3d/8.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Auraa o lauraaa?</h3>
-                    <p>Yo farmeando aura.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Animación</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card-3d" data-aos="fade-up" data-aos-delay="200">
-                <div class="media-container">
-                    <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
-                        <source data-src="3d/Comp51.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Productos</h3>
-                    <p>Render final de joyería</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Animación</span>
-                    </div>
-                </div>
-            </article>
-
-
-            <article class="card-3d" data-aos="fade-up" data-aos-delay="200">
-                <div class="media-container">
-                    <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
-                        <source data-src="3d/helenaaa_2.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>VoxHead</h3>
-                    <p>Secuencia animada.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Animación</span>
-                    </div>
-                </div>
-            </article>
-
+            <div class="project-grid">
 
                 <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
-                <div class="media-container">
-                    <model-viewer 
-                        src="3d/conejo.glb" 
-                        alt="Modelo 3D Conejo" 
-                        loading="lazy"
-                        camera-controls 
-                        auto-rotate 
-                        shadow-intensity="1"
-                        camera-orbit="45deg 55deg 4m">
-                    </model-viewer>
-                </div>
-                <div class="project-info">
-                    <h3>Character: Conejo</h3>
-                    <p>Nuevo modelo 3D del conejo.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">GLB</span>
-                        <span class="tech-tag">Modelado</span>
+                    <div class="media-container">
+                        <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
+                            <source data-src="3d/antesdesub.mp4" type="video/mp4">
+                        </video>
                     </div>
-                </div>
-            </article>
-
-            
-            <article class="card-3d" data-aos="fade-up">
-                <div class="media-container">
-                    <model-viewer 
-                        src="3d/raolet.glb" 
-                        alt="Modelo 3D Raolet"
-                        loading="lazy" 
-                        camera-controls 
-                        auto-rotate 
-                        shadow-intensity="1">
-                    </model-viewer>
-                </div>
-                <div class="project-info">
-                    <h3>Raolet</h3>
-                    <p>Nuevo modelo 3D optimizado e interactivo.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">GLB</span>
-                        <span class="tech-tag">Personaje</span>
+                    <div class="project-info">
+                        <h3>Composición</h3>
+                        <p>Ella es Yeyisss</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Animación</span>
+                        </div>
                     </div>
-                </div>
-            </article>
+                </article>
 
-            <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
-                <div class="media-container">
-                    <model-viewer 
-                        src="3d/tilinasglb.glb" 
-                        alt="Modelo 3D Tilinas" 
-                        loading="lazy"
-                        camera-controls 
-                        auto-rotate 
-                        shadow-intensity="1"
-                        camera-orbit="45deg 55deg 4m">
-                    </model-viewer>
-                </div>
-                <div class="project-info">
-                    <h3>Character: Tilinas</h3>
-                    <p>Modelo completo con topología limpia.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">GLB</span>
-                        <span class="tech-tag">Modelado</span>
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
+                            <source data-src="3d/bmth.mp4" type="video/mp4">
+                        </video>
                     </div>
-                </div>
-            </article>
-
-               <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
-                <div class="media-container">
-                    <model-viewer 
-                        src="3d/ryan.glb" 
-                        alt="Modelo 3D Ryan Reynolds" 
-                        loading="lazy"
-                        camera-controls 
-                        auto-rotate 
-                        shadow-intensity="1"
-                        camera-orbit="45deg 55deg 4m">
-                    </model-viewer>
-                </div>
-                <div class="project-info">
-                    <h3>Character: Ryan Reynolds</h3>
-                    <p>Modelo completo con topología limpia.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">GLB</span>
-                        <span class="tech-tag">Modelado</span>
+                    <div class="project-info">
+                        <h3>Dehumanizade</h3>
+                        <p>Fanmade "Dehumanizade BMTH"</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Animación</span>
+                        </div>
                     </div>
-                </div>
-            </article>
+                </article>
 
-          <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
-                <div class="media-container">
-                    <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
-                        <source data-src="3d/raolet.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Animacion</h3>
-                    <p>Raolet sentadito en una hogera.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Rigging</span>
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
+                            <source data-src="3d/jess3_2.mp4" type="video/mp4">
+                        </video>
                     </div>
-                </div>
-            </article>
-
-            <article class="card-3d" data-aos="fade-up"  data-aos-delay="200">
-                <div class="media-container">
-                    <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
-                        <source data-src="3d/aniamcion.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Corto Animado</h3>
-                    <p>Proyecto final de animación y narrativa.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Animación</span>
+                    <div class="project-info">
+                        <h3>Animación: Jess</h3>
+                        <p>Secuencia animada de Yeyisss.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Animación</span>
+                        </div>
                     </div>
-                </div>
-            </article>
+                </article>
 
-            <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
-                <div class="media-container">
-                    <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
-                        <source data-src="3d/rig_asuna.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Rigging Avanzado</h3>
-                    <p>Setup de huesos y controles en Asuna.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Rigging</span>
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
+                            <source data-src="3d/8.mp4" type="video/mp4">
+                        </video>
                     </div>
-                </div>
-            </article>
-
-            <article class="card-3d" data-aos="fade-up" data-aos-delay="200">
-                <div class="media-container">
-                    <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
-                        <source data-src="3d/torsos.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Estudio de Anatomía</h3>
-                    <p>Escultura digital de torsos en ZBrush.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">ZBrush</span>
+                    <div class="project-info">
+                        <h3>Auraa o lauraaa?</h3>
+                        <p>Yo farmeando aura.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Animación</span>
+                        </div>
                     </div>
-                </div>
-            </article>
+                </article>
 
-        
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
+                            <source data-src="3d/Comp51.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>Productos</h3>
+                        <p>Render final de joyería</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Animación</span>
+                        </div>
+                    </div>
+                </article>
 
-            
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
+                            <source data-src="3d/helenaaa_2.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>VoxHead</h3>
+                        <p>Secuencia animada.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Animación</span>
+                        </div>
+                    </div>
+                </article>
 
-        </div>
-    </div>
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
+                            <source data-src="3d/raolet.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>Animación</h3>
+                        <p>Raolet sentadito en una hoguera.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Rigging</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
+                            <source data-src="3d/aniamcion.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>Corto Animado</h3>
+                        <p>Proyecto final de animación y narrativa.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Animación</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
+                            <source data-src="3d/rig_asuna.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>Rigging Avanzado</h3>
+                        <p>Setup de huesos y controles en Asuna.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Rigging</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <video class="media-content lazy-video" loop muted playsinline preload="none" data-autoplay="true">
+                            <source data-src="3d/torsos.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>Estudio de Anatomía</h3>
+                        <p>Escultura digital de torsos en ZBrush.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">ZBrush</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: MODELOS 3D INTERACTIVOS -->
+        <section id="modelos" style="padding-top: 2rem;">
+            <h2 style="font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 2.5rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 1rem;" data-aos="fade-right">
+                <span style="color: var(--accent-morado);">02 //</span> MODELOS 3D INTERACTIVOS
+            </h2>
+
+            <div class="project-grid">
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <model-viewer 
+                            src="3d/busto.glb" 
+                            alt="Esculpido" 
+                            loading="lazy"
+                            camera-controls 
+                            auto-rotate 
+                            shadow-intensity="1"
+                            camera-orbit="45deg 55deg 4m">
+                        </model-viewer>
+                    </div>
+                    <div class="project-info">
+                        <h3>Character: Jesica</h3>
+                        <p>Nuevo modelo 3D de un busto.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">GLB</span>
+                            <span class="tech-tag">Modelado</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <model-viewer 
+                            src="3d/coca.glb" 
+                            alt="Esculpido" 
+                            loading="lazy"
+                            camera-controls 
+                            auto-rotate 
+                            shadow-intensity="1"
+                            camera-orbit="45deg 55deg 4m">
+                        </model-viewer>
+                    </div>
+                    <div class="project-info">
+                        <h3>Character: Coca</h3>
+                        <p>Nuevo modelo 3D de un gatito.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">GLB</span>
+                            <span class="tech-tag">Modelado</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <model-viewer 
+                            src="3d/plaid_reverie.glb" 
+                            alt="Esculpido" 
+                            loading="lazy"
+                            camera-controls 
+                            auto-rotate 
+                            shadow-intensity="1"
+                            camera-orbit="45deg 55deg 4m">
+                        </model-viewer>
+                    </div>
+                    <div class="project-info">
+                        <h3>Character: Yeyis</h3>
+                        <p>Nuevo modelo 3D de Yeye.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">GLB</span>
+                            <span class="tech-tag">Modelado</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <model-viewer 
+                            src="3d/neon_solitude.glb" 
+                            alt="Esculpido" 
+                            loading="lazy"
+                            camera-controls 
+                            auto-rotate 
+                            shadow-intensity="1"
+                            camera-orbit="45deg 55deg 4m">
+                        </model-viewer>
+                    </div>
+                    <div class="project-info">
+                        <h3>Character: Yeye</h3>
+                        <p>Nuevo modelo 3D de Yeye.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">GLB</span>
+                            <span class="tech-tag">Modelado</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <model-viewer 
+                            src="3d/conejo.glb" 
+                            alt="Modelo 3D Conejo" 
+                            loading="lazy"
+                            camera-controls 
+                            auto-rotate 
+                            shadow-intensity="1"
+                            camera-orbit="45deg 55deg 4m">
+                        </model-viewer>
+                    </div>
+                    <div class="project-info">
+                        <h3>Character: Conejo</h3>
+                        <p>Nuevo modelo 3D del conejo.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">GLB</span>
+                            <span class="tech-tag">Modelado</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <model-viewer 
+                            src="3d/raolet.glb" 
+                            alt="Modelo 3D Raolet"
+                            loading="lazy" 
+                            camera-controls 
+                            auto-rotate 
+                            shadow-intensity="1">
+                        </model-viewer>
+                    </div>
+                    <div class="project-info">
+                        <h3>Raolet</h3>
+                        <p>Nuevo modelo 3D optimizado e interactivo.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">GLB</span>
+                            <span class="tech-tag">Personaje</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <model-viewer 
+                            src="3d/tilinasglb.glb" 
+                            alt="Modelo 3D Tilinas" 
+                            loading="lazy"
+                            camera-controls 
+                            auto-rotate 
+                            shadow-intensity="1"
+                            camera-orbit="45deg 55deg 4m">
+                        </model-viewer>
+                    </div>
+                    <div class="project-info">
+                        <h3>Character: Tilinas</h3>
+                        <p>Modelo completo con topología limpia.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">GLB</span>
+                            <span class="tech-tag">Modelado</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-container">
+                        <model-viewer 
+                            src="3d/ryan.glb" 
+                            alt="Modelo 3D Ryan Reynolds" 
+                            loading="lazy"
+                            camera-controls 
+                            auto-rotate 
+                            shadow-intensity="1"
+                            camera-orbit="45deg 55deg 4m">
+                        </model-viewer>
+                    </div>
+                    <div class="project-info">
+                        <h3>Character: Ryan Reynolds</h3>
+                        <p>Modelo completo con topología limpia.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">GLB</span>
+                            <span class="tech-tag">Modelado</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
 
     <footer id="contacto" data-aos="fade-up">
         <p style="color: var(--accent-verde); font-family: monospace; margin-bottom: 1rem;">¿CREAMOS ALGO?</p>
@@ -389,6 +409,6 @@
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
-<script src="main.js" defer></script>
+    <script src="main.js" defer></script>
 </body>
 </html>
