@@ -251,7 +251,7 @@ footer {
 model-viewer {
     width: 100%;
     height: 100%;
-    background-color: #121212; /* Fondo oscuro para que resalte el modelo */
+    background-color: #151515; /* Fondo gris oscuro elegante */
     --poster-color: transparent;
 }
 
@@ -286,87 +286,77 @@ model-viewer {
     border: 1px solid rgba(98, 0, 234, 0.3);
 }
 
-/* --- ESTILOS EXTRA PARA MODELOS 3D --- */
-model-viewer {
-    width: 100%;
-    height: 100%;
-    background-color: #151515; /* Fondo gris oscuro elegante */
-    --poster-color: transparent;
+/* --- ESTILOS PIXEL ART / SPRITES --- */
+.sprite-box {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    min-height: 180px;
+    cursor: pointer;
+    position: relative;
 }
 
-   .sprite-box {
-            background: rgba(0, 0, 0, 0.4);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 12px;
-            padding: 20px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            transition: 0.3s;
-            min-height: 180px;
-            cursor: pointer;
-            position: relative;
-        }
+.sprite-box:hover {
+    border-color: var(--accent-verde);
+    background: rgba(0, 255, 136, 0.05);
+    transform: translateY(-5px);
+}
 
-        .sprite-box:hover {
-            border-color: var(--accent-verde);
-            background: rgba(0, 255, 136, 0.05);
-            transform: translateY(-5px);
-        }
+.sprite-box::after { content: '▶'; position: absolute; top: 10px; right: 10px; font-size: 12px; color: var(--accent-verde); opacity: 0; transition: 0.3s; }
+.sprite-box:hover::after { opacity: 1; }
+.sprite-box.playing { border-color: var(--accent-morado); background: rgba(98, 0, 234, 0.1); }
+.sprite-box.playing::after { content: '❚❚'; color: var(--accent-morado); opacity: 1; }
 
-       
-        .sprite-box::after { content: '▶'; position: absolute; top: 10px; right: 10px; font-size: 12px; color: var(--accent-verde); opacity: 0; transition: 0.3s; }
-        .sprite-box:hover::after { opacity: 1; }
-        .sprite-box.playing { border-color: var(--accent-morado); background: rgba(98, 0, 234, 0.1); }
-        .sprite-box.playing::after { content: '❚❚'; color: var(--accent-morado); opacity: 1; }
+.pixel-art {
+    image-rendering: pixelated;
+    width: 64px;
+    transform: scale(2.5);
+    margin-bottom: 15px;
+    pointer-events: none;
+}
 
-        .pixel-art {
-            image-rendering: pixelated;
-            width: 64px;
-            transform: scale(2.5);
-            margin-bottom: 15px;
-            pointer-events: none;
-        }
+.sprite-label {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #888;
+    font-family: monospace;
+    text-transform: uppercase;
+    text-align: center;
+}
 
-        .sprite-label {
-            margin-top: 20px;
-            font-size: 0.8rem;
-            color: #888;
-            font-family: monospace;
-            text-transform: uppercase;
-            text-align: center;
-        }
+/* Grid estándar */
+.sprites-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
 
-        /* Grid estándar */
-        .sprites-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-            gap: 20px;
-            margin-top: 20px;
-        }
+/* Grid más pequeño para pares (Máscara + Ataque) */
+.pair-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Siempre 2 columnas */
+    gap: 15px;
+    max-width: 400px; /* Que no se estiren mucho */
+    margin-bottom: 40px;
+}
 
-        /* Grid más pequeño para pares (Máscara + Ataque) */
-        .pair-grid {
-             display: grid;
-             grid-template-columns: repeat(2, 1fr); /* Siempre 2 columnas */
-             gap: 15px;
-             max-width: 400px; /* Que no se estiren mucho */
-             margin-bottom: 40px;
-        }
+.element-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: var(--white);
+}
 
-        .element-title {
-            font-family: 'Syne', sans-serif;
-            font-size: 1.2rem;
-            margin-bottom: 15px;
-            color: var(--white);
-        }
+.game-separator { border-top: 1px dashed rgba(255,255,255,0.2); margin: 80px 0 40px; }
 
-        .game-separator { border-top: 1px dashed rgba(255,255,255,0.2); margin: 80px 0 40px; }
-
-
-        /* --- ESTILOS EXCLUSIVOS PARA 2D (MASONRY) --- */
-
+/* --- ESTILOS EXCLUSIVOS PARA 2D (MASONRY) --- */
 .masonry-gallery {
     column-count: 3; /* 3 Columnas en PC */
     column-gap: 20px;
@@ -397,7 +387,6 @@ model-viewer {
     transition: filter 0.3s;
 }
 
-/* Efecto opcional: un poco oscuros hasta que pasas el mouse */
 .art-item img:hover {
     filter: brightness(1.1);
 }
@@ -422,15 +411,6 @@ model-viewer {
     color: white;
     text-transform: uppercase;
 }
-
-/* RESPONSIVE PARA 2D */
-@media (max-width: 900px) {
-    .masonry-gallery { column-count: 2; }
-}
-@media (max-width: 600px) {
-    .masonry-gallery { column-count: 1; }
-}
-
 
 .art-video, 
 .art-item video {
@@ -482,11 +462,12 @@ img {
     }
 }
 
-@media (max-width: 430px) {
+@media (max-width: 600px) {
     .masonry-gallery {
         column-count: 1;
     }
 }
+
 .card-title-3d {
     font-size: clamp(2rem, 3.2vw, 2.35rem);
     letter-spacing: -1px;
